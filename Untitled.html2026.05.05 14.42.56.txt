@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>От сердца к сердцу — помощь при долге</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #f76c6c, #ff8c00);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0,0,0,0.3);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    /* Быстрый переход меню */
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      padding: 15px 0;
+    }
+
+    .btn {
+      padding: 15px 20px;
+      background-color: #fff;
+      color: #f76c6c;
+      border: none;
+      border-radius: 10px;
+      font-size: 1.1em;
+      font-weight: bold;
+      text-align: center;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+      min-width: 200px;
+    }
+    .btn:hover {
+      background-color: #f76c6c;
+      color: #fff;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2em;
+      margin: 30px 0 15px;
+    }
+
+    p {
+      font-size: 1.2em;
+      text-align: center;
+    }
+
+    /* Кнопка пожертвовать */
+    .donate-section {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    /* Контакты */
+    #contacts {
+      margin-top: 40px;
+      padding: 20px;
+      background-color: rgba(255,255,255,0.2);
+      border-radius: 12px;
+    }
+
+    #contacts h3 {
+      text-align: center;
+      font-size: 1.6em;
+      margin-bottom: 15px;
+    }
+
+    /* Адаптивность для мобильных */
+    @media(max-width: 600px){
+      .menu {
+        flex-direction: column;
+        align-items: center;
+      }
+      .btn {
+        width: 80%;
+        font-size: 1em;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>От сердца к сердцу</h1>
+</header>
+
+<!-- Быстрые кнопки -->
+<div class="menu">
+  <a href="#donate" class="btn">Пожертвовать</a>
+  <a href="#contacts" class="btn">Контакты</a>
+</div>
+
+<main>
+  <section id="about">
+    <h2>Помощь при долге и кредите</h2>
+    <p>
+      Мы собираем пожертвования, чтобы помочь тем, кто испытывает трудности с долгами и кредитами. Ваша помощь — это возможность восстановить финансовое спокойствие и начать жить заново. Каждое пожертвование — важный вклад в светлое будущее!
+    </p>
+  </section>
+
+  <section id="donate" class="donate-section">
+    <h2>Подарите помощь сейчас</h2>
+    <a href="https://webmoney.com/purchase?wmid=Z593758983050" target="_blank" class="btn">Пожертвовать через WebMoney</a>
+    <p style="margin-top:15px; font-size:1.2em;">или номер кошелька: <strong>Z593758983050</strong></p>
+  </section>
+
+  <section id="contacts" style="margin-top:40px;">
+    <h3>Наши контакты</h3>
+    <p style="text-align:center;">Telegram: <a href="https://t.me/Olibie_2018" style="color:#fff; font-weight:bold;" target="_blank">@Olibie_2018</a></p>
+  </section>
+</main>
+
+<footer style="text-align:center; padding:20px; background-color: rgba(0,0,0,0.2); margin-top:40px;">
+  <p>&copy; 2024 «От сердца к сердцу». Ваша помощь важна!</p>
+</footer>
+
+</body>
+</html>
